@@ -64,6 +64,8 @@ rtp://239.94.0.112:5140/?fcc=220.167.81.247:8027
 rtp://239.94.0.113:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/广东卫视4K.png" group-title="卫视;4K" catchup="default" catchup-source="rtsp://118.123.185.42/PLTV/88888896/224/3221228758/766421188.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",广东卫视4K
 rtp://239.94.0.114:5140/?fcc=220.167.81.247:8027
+#EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/天津卫视4K.png" group-title="其他",天津卫视4K
+rtp://239.94.0.130:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/山东卫视4K.png" group-title="卫视;4K",山东卫视4K
 rtp://239.94.0.120:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="湖南卫视高清" tvg-name="湖南卫视高清" tvg-logo="https://iptv.ty.uy/tvlogo/湖南卫视高清.png" group-title="卫视" catchup="default" catchup-source="rtsp://118.123.185.42/PLTV/88888896/224/3221227953/10000100000000060000000003734332_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视高清
@@ -240,8 +242,6 @@ rtp://239.94.1.34:5140/?fcc=220.167.81.247:8027&fec=5139
 rtp://239.94.1.35:5140/?fcc=220.167.81.247:8027&fec=5139
 #EXTINF:-1 tvg-id="音乐现场高清专区" tvg-name="音乐现场高清专区" tvg-logo="https://iptv.ty.uy/tvlogo/音乐现场高清专区.png" group-title="综艺音乐",音乐现场高清专区
 rtp://239.94.1.36:5140/?fcc=220.167.81.247:8027
-#EXTINF:-1 tvg-id="戏曲精选专区" tvg-name="戏曲精选专区" tvg-logo="https://iptv.ty.uy/tvlogo/戏曲精选专区.png" group-title="综艺音乐",戏曲精选专区
-rtp://239.94.1.37:5140/?fcc=220.167.81.247:8027&fec=5139
 #EXTINF:-1 tvg-id="戏曲专区" tvg-name="戏曲专区" tvg-logo="https://iptv.ty.uy/tvlogo/戏曲专区.png" group-title="综艺音乐",戏曲专区
 rtp://239.94.1.38:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="魅力时尚高清专区" tvg-name="魅力时尚高清专区" tvg-logo="https://iptv.ty.uy/tvlogo/魅力时尚高清专区.png" group-title="生活综合" catchup="default" catchup-source="rtsp://118.123.185.42/PLTV/88888888/224/3221226503/10000100000000060000000000076469_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",魅力时尚高清专区
@@ -252,18 +252,12 @@ rtp://239.94.1.41:5140/?fcc=220.167.81.247:8027&fec=8027
 rtp://239.94.1.43:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="爱体育专区" tvg-name="爱体育专区" tvg-logo="https://iptv.ty.uy/tvlogo/爱体育专区.png" group-title="体育",爱体育专区
 rtp://239.94.1.44:5140/?fcc=220.167.81.247:8027
-#EXTINF:-1 tvg-id="电竞天堂高清专区" tvg-name="电竞天堂高清专区" tvg-logo="https://iptv.ty.uy/tvlogo/电竞天堂高清专区.png" group-title="体育" catchup="default" catchup-source="rtsp://118.123.185.42/PLTV/88888888/224/3221226199/00000100000000060000000000035192_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",电竞天堂高清专区
-rtp://239.94.1.45:5140/?fcc=220.167.81.247:8027&fec=5139
-#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://iptv.ty.uy/tvlogo/游戏风云.png" group-title="体育" catchup="default" catchup-source="rtsp://118.123.185.42/PLTV/88888888/224/3221226193/00000100000000060000000000035189_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",游戏风云
-rtp://239.94.1.46:5140/?fcc=220.167.81.247:8027&fec=5139
 #EXTINF:-1 tvg-id="足球高清专区" tvg-name="足球高清专区" tvg-logo="https://iptv.ty.uy/tvlogo/足球高清专区.png" group-title="体育",足球高清专区
 rtp://239.94.1.47:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="红色影院专区" tvg-name="红色影院专区" tvg-logo="https://iptv.ty.uy/tvlogo/红色影院专区.png" group-title="影视",红色影院专区
 rtp://239.94.1.48:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="经典剧场专区" tvg-name="经典剧场专区" tvg-logo="https://iptv.ty.uy/tvlogo/经典剧场专区.png" group-title="影视",经典剧场专区
 rtp://239.94.1.49:5140/?fcc=220.167.81.247:8027
-#EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="https://iptv.ty.uy/tvlogo/家庭理财.png" group-title="生活综合",家庭理财
-rtp://239.94.1.50:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="墨宝高清专区" tvg-name="墨宝高清专区" tvg-logo="https://iptv.ty.uy/tvlogo/墨宝高清专区.png" group-title="生活综合;教育",墨宝高清专区
 rtp://239.94.1.51:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="军事高清专区" tvg-name="军事高清专区" tvg-logo="https://iptv.ty.uy/tvlogo/军事高清专区.png" group-title="纪实新闻",军事高清专区
@@ -274,18 +268,10 @@ rtp://239.94.1.53:5140/?fcc=220.167.81.247:8027
 rtp://239.94.1.54:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="看天下精选专区" tvg-name="看天下精选专区" tvg-logo="https://iptv.ty.uy/tvlogo/看天下精选专区.png" group-title="纪实新闻;生活综合",看天下精选专区
 rtp://239.94.1.68:5140
-#EXTINF:-1 tvg-id="导视专区" tvg-name="导视专区" tvg-logo="https://iptv.ty.uy/tvlogo/导视专区.png" group-title="生活综合",导视专区
-rtp://239.94.1.55:5140/?fcc=220.167.81.247:8027&fec=5139
 #EXTINF:-1 tvg-id="收视指南专区" tvg-name="收视指南专区" tvg-logo="https://iptv.ty.uy/tvlogo/收视指南专区.png" group-title="生活综合",收视指南专区
 rtp://239.94.1.56:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="蓉城先锋专区" tvg-name="蓉城先锋专区" tvg-logo="https://iptv.ty.uy/tvlogo/蓉城先锋专区.png" group-title="四川;生活综合",蓉城先锋专区
 rtp://239.94.1.57:5140/?fcc=220.167.81.247:8027
-#EXTINF:-1 tvg-id="4K视界专区" tvg-name="4K视界专区" tvg-logo="https://iptv.ty.uy/tvlogo/4K视界专区.png" group-title="4K;生活综合",4K视界专区
-rtp://239.94.1.60:5140/?fcc=220.167.81.247:8027
-#EXTINF:-1 tvg-id="4K纪实专区" tvg-name="4K纪实专区" tvg-logo="https://iptv.ty.uy/tvlogo/4K纪实专区.png" group-title="4K;纪实新闻",4K纪实专区
-rtp://239.94.1.69:5140/?fcc=220.167.81.247:8027
-#EXTINF:-1 tvg-id="4K少儿专区" tvg-name="4K少儿专区" tvg-logo="https://iptv.ty.uy/tvlogo/4K少儿专区.png" group-title="4K;少儿",4K少儿专区
-rtp://239.94.1.70:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" tvg-logo="https://iptv.ty.uy/tvlogo/CGTN西班牙语.png" group-title="央视;港台国际" catchup="default" catchup-source="rtsp://118.123.185.42/PLTV/88888896/224/3221228874/764702881.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN西班牙语
 rtp://239.94.1.65:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="https://iptv.ty.uy/tvlogo/CGTN法语.png" group-title="央视;港台国际" catchup="default" catchup-source="rtsp://118.123.185.42/PLTV/88888896/224/3221228753/764702963.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN法语
@@ -392,6 +378,24 @@ rtp://239.94.0.126:5140/?fcc=220.167.81.247:8027
 rtp://239.94.0.127:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/山东卫视4K.png" group-title="卫视;4K",山东卫视4K
 rtp://239.94.0.128:5140/?fcc=220.167.81.247:8027
+#EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/天津卫视4K.png" group-title="其他",天津卫视4K
+rtp://239.94.0.135:5140/?fcc=220.167.81.247:8027
+#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/江西卫视4K.png" group-title="其他",江西卫视4K
+rtp://239.94.0.136:5140/?fcc=220.167.81.247:8027
+#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/贵州卫视4K.png" group-title="其他",贵州卫视4K
+rtp://239.94.0.137:5140/?fcc=220.167.81.247:8027
+#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/辽宁卫视4K.png" group-title="其他",辽宁卫视4K
+rtp://239.94.0.138:5140/?fcc=220.167.81.247:8027
+#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/重庆卫视4K.png" group-title="其他",重庆卫视4K
+rtp://239.94.0.139:5140/?fcc=220.167.81.247:8027
+#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/江西卫视4K.png" group-title="其他",江西卫视4K
+rtp://239.94.0.131:5140/?fcc=220.167.81.247:8027
+#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/贵州卫视4K.png" group-title="其他",贵州卫视4K
+rtp://239.94.0.132:5140/?fcc=220.167.81.247:8027
+#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/辽宁卫视4K.png" group-title="其他",辽宁卫视4K
+rtp://239.94.0.133:5140/?fcc=220.167.81.247:8027
+#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" tvg-logo="https://iptv.ty.uy/tvlogo/重庆卫视4K.png" group-title="其他",重庆卫视4K
+rtp://239.94.0.134:5140/?fcc=220.167.81.247:8027
 #EXTINF:-1 tvg-id="i成都" tvg-name="i成都" tvg-logo="https://iptv.ty.uy/tvlogo/i成都.png" group-title="四川;生活综合" catchup="default" catchup-source="rtsp://118.123.185.42/PLTV/88888896/224/3221228398/647574497.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",i成都
 rtp://239.94.2.1:5140/?fcc=220.167.81.247:8027&fec=1233
 #EXTINF:-1 tvg-id="爱乐山" tvg-name="爱乐山" tvg-logo="https://iptv.ty.uy/tvlogo/爱乐山.png" group-title="四川;生活综合" catchup="default" catchup-source="rtsp://118.123.185.42/PLTV/88888896/224/3221228461/653208236.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",爱乐山
